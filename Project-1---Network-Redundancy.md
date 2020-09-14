@@ -1,6 +1,6 @@
 In this project I worked on the basic setup and connection of the given virtual machines on vcenter. Below I have included the IPs used on each VM along with some of the setup process.
 
-
+**_Link to video showing deliverable:_** 
 
 ***
 
@@ -87,3 +87,4 @@ run google-authentication and say yes to to the question. When a pop up appears 
 
 **Reflection**
 
+What I learned to be the hardest part of this project was the creation and connection of vrrp between the two routers. I at first only added one connection so I did not understand why it wouldn't function on its own. Once I added the priority to the commands it worked as it was intended to do. 
