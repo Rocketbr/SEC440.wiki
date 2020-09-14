@@ -1,6 +1,6 @@
 In this project I worked on the basic setup and connection of the given virtual machines on vcenter. Below I have included the IPs used on each VM along with some of the setup process.
 
-**_Link to video showing deliverable:_** 
+**_Link to video showing deliverable:_** [Video link here](https://drive.google.com/file/d/10uLjdzONqvyTUBoyw9eWvPaOBksqMf9r/view?usp=sharing)
 
 ***
 
