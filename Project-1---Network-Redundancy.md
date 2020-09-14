@@ -27,26 +27,63 @@ nat source rule 50 outbound-interface eth0 source address 10.0.5.0/24
 
 nat source rule 50 outbound-interface eth0 translation address masquerade
 
-nat destination rule 10 description "port forwarding http wan
+nat destination rule 10 description "port forwarding http wan to web01"
+
+nat destination rule 10 destination port 80
+
+nat destination rule 10 inbound-interface eth0
+
+nat destination rule 10 protocol tcp
+
+nat destination rule 10 translation address 10.0.5.100
+
+nat destination rule 20 description "port forwarding ssh wan to web01"
+
+nat destination rule 20 destination port 22
+
+nat destination rule 20 inbound-interface eth0
+
+nat destination rule 20 protocol tcp
+
+nat destination rule 20 translation address 10.0.5.100
+
 
 _Vrrp_ 
 
-vrrp group Con interface eth0
+vrrp group wangroup4 interface eth0
 
-vrrp group Con virtual-address 10.0.17.74/24
+vrrp group wangroup4 virtual-address 10.0.17.74/24
 
-vrrp group Con vrid 10
+vrrp group wangroup4 vrid 154
 
-vrrp group Con interface eth1
+vrrp group langroup interface eth1
 
-vrrp group Con virtual-address 10.0.5.1
+vrrp group langroup4 virtual-address 10.0.5.1
 
-vrrp group Con vrid 10
+vrrp group langroup vrid 93
 
 _Protocols_
  
 protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
-_Service_
 
-service ssh port 22
+***
+
+**Web01 Configuration**
+
+Enable port 22/tcp and port 80/tcp in firewall.
+
+Enable services http, https, and ssh in firewall.
+
+Added google authentication to web01. 
+Download google-authentication via sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+run google-authentication and say yes to to the question. When a pop up appears with the secret key add it to the google authenticator app. Add "auth required pam_google_authenticator.so nullok" to /etc/pam.d/sshd. Also add "ChallengeResponseAuthentication yes" and "AuthenticationMethods keyboard-interactive" to /etc/ssh/sshd_config. Restart sshd service and the connection should be good to go.
+
+
+
+***
+
+
+**Reflection**
+
