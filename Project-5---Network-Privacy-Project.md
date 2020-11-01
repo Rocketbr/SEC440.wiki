@@ -1,6 +1,6 @@
 # Project 5 - Network Privacy Project
 
-Video Demo: TCPCrypt Video
+Video Demo: [TCPCrypt Video](https://drive.google.com/file/d/1bCK9EVM5WFwhikBsE8Ld_yANnNT0zA-0/view?usp=sharing)
 
 For this project I used TCPcrypt. TCPcrypt is an old encryption software that needs a GitHub download in order to set it up. Unlike other encryption software, TCPcrypt does not have its own UI. Instead TCPcrypt uses bash files and command lines in order to encrypt all traffic on the network. To see the traffic from TCPcrypt we need to do a tcpdump. If we wanted to view the exact packages ass they appeared we would have to do the following command with the last part being the page we want to see. ``sudo tcpdump -X -s0 host (page)`` 
 
