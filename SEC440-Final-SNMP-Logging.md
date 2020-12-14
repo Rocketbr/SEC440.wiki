@@ -2,6 +2,12 @@
 
 For this final project I have decided to go with an SNMP viewer for connected devices on the network. Once configured the target devices should send event logs to the windows server based on the event configuration file.
 
+## Links to parts:
+
+**Video Link here**
+
+Presentation: Link Here
+
 ## Devices in use
 
 Ad01-connor (Windows Server 2016)
