@@ -4,9 +4,9 @@ For this final project I have decided to go with an SNMP viewer for connected de
 
 ## Links to parts:
 
-**Video Link here**
+**[Video Link Here](https://drive.google.com/file/d/14PychWpKjEz98jrY6WTWOq-w43Tk8nGm/view?usp=sharing)**
 
-Presentation: Link Here
+[Presentation Video Link Here](https://drive.google.com/file/d/1-X0BWdkVTENb4y3PP-_NgGtigIeSlldO/view?usp=sharing)
 
 ## Devices in use
 
